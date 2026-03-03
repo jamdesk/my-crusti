@@ -1,0 +1,72 @@
+---
+title: Tabs & Accordions
+description: Tabbed content and collapsible sections
+---
+
+## Tabs
+
+Show the same thing across languages or platforms:
+
+<Tabs>
+  <Tab title="Node.js">
+    ```javascript
+    const acme = new Acme('sk_live_abc123');
+    const payment = await acme.payments.create({
+      amount: 2500,
+      currency: 'usd',
+    });
+    ```
+  </Tab>
+  <Tab title="Python">
+    ```python
+    acme = Acme('sk_live_abc123')
+    payment = acme.payments.create(
+        amount=2500,
+        currency='usd',
+    )
+    ```
+  </Tab>
+  <Tab title="cURL">
+    ```bash
+    curl https://api.acme.com/v1/payments \
+      -H "Authorization: Bearer sk_live_abc123" \
+      -d amount=2500 \
+      -d currency=usd
+    ```
+  </Tab>
+</Tabs>
+
+```mdx
+<Tabs>
+  <Tab title="Node.js">
+    Content for the Node.js tab.
+  </Tab>
+  <Tab title="Python">
+    Content for the Python tab.
+  </Tab>
+</Tabs>
+```
+
+## Accordions
+
+Good for FAQs and optional details:
+
+<AccordionGroup>
+  <Accordion title="How do I get my API key?">
+    Sign up at [app.acme.com](https://app.acme.com) and navigate to **Settings → API Keys**. You'll get a test key and a live key.
+  </Accordion>
+  <Accordion title="What currencies do you support?">
+    Over 135 currencies. Pass a three-letter ISO code (e.g., `usd`, `eur`, `gbp`) in the `currency` field.
+  </Accordion>
+  <Accordion title="Is there a sandbox for testing?">
+    Yes. Use your `sk_test_` key and no real charges are created. Test card number: `4242 4242 4242 4242`.
+  </Accordion>
+</AccordionGroup>
+
+```mdx
+<AccordionGroup>
+  <Accordion title="Your question here">
+    The answer.
+  </Accordion>
+</AccordionGroup>
+```

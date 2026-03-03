@@ -1,0 +1,65 @@
+{
+  "$schema": "https://www.jamdesk.com/docs.json",
+  "name": "Acme Docs",
+  "description": "Acme Payments API documentation",
+  "theme": "jam",
+  "colors": {
+    "primary": "#6366F1",
+    "light": "#818CF8",
+    "dark": "#4F46E5"
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Get Started",
+      "href": "/quickstart"
+    }
+  },
+  "api": {
+    "openapi": ["/openapi/acme.yaml"]
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Docs",
+        "icon": "book-open",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "configuration"
+            ]
+          },
+          {
+            "group": "Writing Content",
+            "pages": [
+              "writing/pages",
+              "writing/components",
+              "writing/code-blocks",
+              "writing/images"
+            ]
+          },
+          {
+            "group": "Component Reference",
+            "pages": [
+              "components/cards",
+              "components/callouts",
+              "components/tabs-and-accordions",
+              "components/steps"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "api-reference",
+              "api-reference/create-payment",
+              "api-reference/list-payments"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

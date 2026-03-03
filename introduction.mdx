@@ -1,0 +1,54 @@
+---
+title: Introduction
+description: Send invoices, process payments, and manage subscriptions with the Acme API
+---
+
+Acme is a payments API for developers. Accept payments, send invoices, and manage subscriptions — all through a single REST API.
+
+<Columns cols={2}>
+  <Card title="Get your API key" icon="key" href="/quickstart">
+    Create an account and make your first API call in under 5 minutes.
+  </Card>
+  <Card title="API Reference" icon="code" href="/api-reference">
+    Endpoints, parameters, and response schemas for every resource.
+  </Card>
+  <Card title="Configuration" icon="gear" href="/configuration">
+    Customize your docs site — branding, navigation, and themes.
+  </Card>
+  <Card title="Components" icon="puzzle-piece" href="/writing/components">
+    Cards, callouts, tabs, steps, and 20+ more MDX components.
+  </Card>
+</Columns>
+
+## How it works
+
+<Steps>
+  <Step title="Install the SDK">
+    ```bash
+    npm install acme-sdk
+    ```
+  </Step>
+  <Step title="Create a payment">
+    ```javascript
+    import { Acme } from 'acme-sdk';
+
+    const acme = new Acme('sk_live_...');
+
+    const payment = await acme.payments.create({
+      amount: 2500,
+      currency: 'usd',
+      customer_id: 'cus_abc123',
+    });
+    ```
+  </Step>
+  <Step title="Handle the response">
+    ```javascript
+    console.log(payment.id);     // "pay_1a2b3c"
+    console.log(payment.status); // "succeeded"
+    ```
+  </Step>
+</Steps>
+
+<Note>
+This is a starter template. Replace this content with your own product documentation — the components and layout are ready to use.
+</Note>

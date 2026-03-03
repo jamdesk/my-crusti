@@ -1,0 +1,45 @@
+---
+title: Steps
+description: Sequential instructions
+---
+
+<Steps>
+  <Step title="Install the SDK">
+    ```bash
+    npm install acme-sdk
+    ```
+  </Step>
+  <Step title="Initialize the client">
+    ```javascript
+    import { Acme } from 'acme-sdk';
+    const acme = new Acme('sk_live_abc123');
+    ```
+  </Step>
+  <Step title="Create a payment">
+    ```javascript
+    const payment = await acme.payments.create({
+      amount: 2500,
+      currency: 'usd',
+      customer_id: 'cus_abc123',
+    });
+    console.log(payment.status); // "succeeded"
+    ```
+  </Step>
+</Steps>
+
+## Usage
+
+```mdx
+<Steps>
+  <Step title="First step">
+    What to do.
+  </Step>
+  <Step title="Second step">
+    What to do next.
+  </Step>
+</Steps>
+```
+
+<Tip>
+Steps work well for setup guides, tutorials, and onboarding flows.
+</Tip>
